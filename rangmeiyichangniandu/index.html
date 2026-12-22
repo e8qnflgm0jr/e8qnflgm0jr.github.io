@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年度盛宴_年度盛宴策划_盛会晚宴体验</title>
+<meta name="description" content="年度盛宴品牌官网，提供年度盛宴策划、盛会晚宴安排、年度盛典体验与定制服务，分享年度盛宴案例与现场资讯。">
+<meta name="keywords" content="年度盛宴,年度盛宴策划,盛会晚宴,年度盛典,晚宴体验">
+<meta name="author" content="年度盛宴">
+<meta property="og:title" content="年度盛宴_年度盛宴策划_盛会晚宴体验">
+<meta property="og:description" content="年度盛宴品牌官网，提供年度盛宴策划、盛会晚宴安排、年度盛典体验与定制服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --primary:#7a1f3d;
+  --primary-dark:#5a1429;
+  --accent:#d9a441;
+  --accent-soft:#f3e3bd;
+  --ink:#23212a;
+  --muted:#5f5b6b;
+  --line:#e4dfe8;
+  --bg:#fbf8f9;
+  --surface:#ffffff;
+  --shadow:0 10px 30px rgba(35,33,42,.10);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.7rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem;border-radius:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.05em;color:var(--primary)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--primary);
+}
+.nav{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap}
+.nav a{padding:.45rem .75rem;border-radius:999px;font-size:.92rem;color:var(--muted);transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--primary-dark)}
+.nav a.active{background:var(--primary);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% 0%,rgba(217,164,65,.22),transparent 60%),
+    radial-gradient(700px 380px at 0% 100%,rgba(122,31,61,.18),transparent 60%),
+    linear-gradient(160deg,#fff7f9,#f7f2f5 55%,#fdf9f2);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1rem;color:var(--primary-dark)}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:36rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(122,31,61,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--accent);background:var(--accent-soft)}
+.hero-art{position:relative}
+.hero-art img{border-radius:24px;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-badge{
+  position:absolute;right:-8px;bottom:-18px;
+  background:#fff;border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);font-size:.82rem;color:var(--muted);
+}
+.hero-badge strong{display:block;color:var(--primary);font-size:1.15rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--primary)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* Section common */
+.section{padding:4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.05rem);margin:0 0 .6rem;color:var(--primary-dark)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:800;margin-bottom:.5rem;
+}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent-soft)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;color:var(--primary-dark)}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:var(--primary-dark);font-weight:700;
+}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--muted);padding-top:.5rem;border-top:1px dashed var(--line)}
+
+/* Filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.filter-btn,.filter-search{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.48rem 1rem;font-size:.88rem;color:var(--muted);
+}
+.filter-btn:hover{border-color:var(--accent);color:var(--primary)}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.filter-search{min-width:220px;flex:1;max-width:320px}
+.filter-search:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(217,164,65,.22)}
+.empty-tip{display:none;color:var(--muted);padding:1rem 0}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;color:var(--muted)}
+.feature-list li::before{
+  content:"◆";color:var(--accent);font-size:.8rem;margin-top:.35rem;
+}
+.feature-list b{color:var(--ink)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem;position:relative;transition:.25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.7rem 0 .4rem;font-size:1rem;color:var(--primary-dark)}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* Metrics */
+.metrics{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 55%,#8b2a4d);
+  color:#fff;border-radius:26px;padding:2.4rem 2rem;
+}
+.metrics .section-head h2{color:#fff}
+.metrics .section-head p{color:rgba(255,255,255,.82)}
+.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.metric{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:1.1rem 1rem;text-align:center}
+.metric b{display:block;font-size:1.9rem;color:var(--accent);line-height:1.2}
+.metric span{font-size:.85rem;color:rgba(255,255,255,.85)}
+
+/* Timeline/Notes */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.25rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:.25s;
+}
+.news-item:hover{border-color:var(--accent-soft);box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-date{text-align:center;background:var(--accent-soft);border-radius:12px;padding:.45rem .7rem;min-width:64px}
+.news-date b{display:block;color:var(--primary-dark);font-size:1.15rem;line-height:1.1}
+.news-date span{font-size:.72rem;color:var(--muted)}
+.news-item h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--primary-dark)}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+.news-item .tag{align-self:start}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-weight:700;color:var(--primary-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span{color:var(--accent);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:220px}
+.faq-a p{padding:0 1.2rem 1rem;margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(160deg,#fff7f9,#fdf3e5);border:1px solid var(--line);
+  border-radius:26px;padding:2.6rem 2rem;text-align:center;
+}
+.cta h2{margin:0 0 .7rem;color:var(--primary-dark);font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.cta p{color:var(--muted);max-width:38rem;margin:0 auto 1.5rem}
+.cta form{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.cta input{
+  border:1px solid var(--line);border-radius:999px;padding:.75rem 1.2rem;min-width:260px;flex:1;max-width:340px;
+  background:#fff;color:var(--ink);
+}
+.cta input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(217,164,65,.22)}
+.form-hint{font-size:.82rem;color:var(--primary);margin-top:.9rem;min-height:1.2rem}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(122,31,61,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;font-size:1.1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#241c26;color:#cdc3d2;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#b9aec0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9c90a5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.footer-brand{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{gap:1.6rem;padding:3.2rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .metric-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;flex-direction:column;align-items:stretch;padding:.6rem .8rem 1rem;gap:.15rem;
+    box-shadow:0 16px 26px rgba(35,33,42,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 3rem}
+  .hero-badge{position:static;margin-top:1rem;display:inline-block}
+  .stats{grid-template-columns:1fr;gap:.7rem}
+  .grid-3,.grid-2,.split,.steps,.metric-grid{grid-template-columns:1fr}
+  .section{padding:2.8rem 0}
+  .metrics{padding:1.8rem 1.2rem}
+  .news-item{grid-template-columns:auto 1fr;gap:.8rem}
+  .news-item .tag{grid-column:1/-1}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"年度盛宴",
+  "url":"https://www.example.com/",
+  "description":"年度盛宴品牌官网，提供年度盛宴策划、盛会晚宴安排、年度盛典体验与定制服务。",
+  "foundingDate":"2016",
+  "areaServed":"全国",
+  "sameAs":["https://www.example.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"年度盛宴",
+  "url":"https://www.example.com/",
+  "description":"年度盛宴策划、盛会晚宴体验与年度盛典资讯平台。",
+  "inLanguage":"zh-CN"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="年度盛宴首页">
+      <span class="logo-mark">宴</span>
+      <span>年度盛宴</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#stories">年度盛宴案例</a>
+      <a href="#craft">策划体系</a>
+      <a href="#service">宴会体验</a>
+      <a href="#steps">服务流程</a>
+      <a href="#news">盛典资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">预约咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Annual Gala Experience</span>
+        <h1>让每一场<em>年度盛宴</em>，都成为值得回味的盛典时刻</h1>
+        <p class="lead">年度盛宴致力于年度盛典与盛会晚宴的整体策划与落地执行，从主题创意、空间设计、流程编排到现场服务，以细节打磨属于品牌与团队的年度盛宴体验，让每一次相聚都有清晰的记忆点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约年度盛宴策划</a>
+          <a class="btn btn-ghost" href="#stories">查看年度盛宴案例</a>
+        </div>
+        <div class="stats" aria-label="年度盛宴关键数据">
+          <div class="stat"><b>620+</b><span>年度盛宴项目落地</span></div>
+          <div class="stat"><b>18</b><span>覆盖城市与目的地</span></div>
+          <div class="stat"><b>4.9/5</b><span>客户年度盛典满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=1200&q=80" alt="年度盛宴现场灯光与圆桌晚宴布置，嘉宾正在举杯庆祝年度盛典" loading="eager" width="1200" height="800">
+        <div class="hero-badge">
+          <strong>2026 年度盛宴季</strong>
+          全新主题与场地方案已上线
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Featured Cases</span>
+        <h2>年度盛宴案例精选：不同场景下的盛典表达</h2>
+        <p>每一场年度盛宴都围绕主办方的品牌气质、参与人群与传播目标展开。以下案例覆盖企业年会、品牌发布、行业峰会晚宴与团队答谢等类型，展示年度盛典从概念到现场的真实呈现。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="年度盛宴案例筛选">
+        <button class="filter-btn active" data-filter="all">全部案例</button>
+        <button class="filter-btn" data-filter="enterprise">企业年会</button>
+        <button class="filter-btn" data-filter="brand">品牌发布</button>
+        <button class="filter-btn" data-filter="summit">峰会晚宴</button>
+        <button class="filter-btn" data-filter="thanks">团队答谢</button>
+        <input class="filter-search" id="caseSearch" type="search" placeholder="搜索年度盛宴案例关键词…" aria-label="搜索年度盛宴案例">
+      </div>
+
+      <div class="grid-3" id="caseGrid">
+        <article class="card" data-cat="enterprise" data-key="星河科技 企业年会 年度盛宴">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80" alt="星河科技年度盛宴企业年会现场，舞台大屏与嘉宾席灯光布置" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">企业年会</span>
+            <h3>星河科技年度盛宴：科技感与温度并存</h3>
+            <p>以“向光而行”为主题，将年度盛宴主视觉、颁奖环节与团队故事串联，现场设置沉浸式灯光通道，让员工在进入会场时即感受到年度盛典的仪式感。</p>
+            <div class="card-meta">
+              <span>320人 · 上海</span>
+              <button class="like-btn" type="button" aria-label="点赞本案例">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-key="澄光品牌 年度盛宴 品牌发布">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" alt="澄光品牌年度盛宴发布晚宴，长桌布置与香槟塔细节" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">品牌发布</span>
+            <h3>澄光品牌年度盛宴：一场关于光的叙事</h3>
+            <p>品牌年度盛宴以光影装置作为叙事主线，从迎宾区到主舞台层层递进，将新品发布融入晚宴流程，使年度盛典成为可被记录与传播的品牌内容。</p>
+            <div class="card-meta">
+              <span>180人 · 杭州</span>
+              <button class="like-btn" type="button" aria-label="点赞本案例">♡ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="summit" data-key="制造峰会 年度盛宴 晚宴">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="制造业峰会年度盛宴晚宴现场，宾客围坐圆桌交流" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">峰会晚宴</span>
+            <h3>制造峰会年度盛宴：让交流发生在餐桌上</h3>
+            <p>把年度盛宴晚宴设计成轻量化的社交场，通过桌位编排与主题对谈，让行业嘉宾在用餐节奏中自然破冰，提升年度盛典的交流效率。</p>
+            <div class="card-meta">
+              <span>260人 · 苏州</span>
+              <button class="like-btn" type="button" aria-label="点赞本案例">♡ 74</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="thanks" data-key="远山团队 年度盛宴 答谢">
+          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80" alt="远山团队年度盛宴答谢晚宴，暖色串灯与户外草坪场景" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">团队答谢</span>
+            <h3>远山团队年度盛宴：草坪上的答谢之夜</h3>
+            <p>以轻松开放的户外形式呈现年度盛宴，设置手写感谢卡、团队影像回放与自由交流区，让年度盛典更多呈现真实的人情味。</p>
+            <div class="card-meta">
+              <span>140人 · 成都</span>
+              <button class="like-btn" type="button" aria-label="点赞本案例">♡ 153</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="enterprise" data-key="嘉禾金融 年度盛宴 年会">
+          <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=80" alt="嘉禾金融年度盛宴年会舞台，金色灯光与颁奖礼现场" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">企业年会</span>
+            <h3>嘉禾金融年度盛宴：稳健气质的高级表达</h3>
+            <p>年度盛宴整体采用克制的金色与深红色调，流程围绕年度回顾、荣誉表彰与未来展望三段展开，舞台机械与背景音乐同步，强化年度盛典的庄重感。</p>
+            <div class="card-meta">
+              <span>400人 · 深圳</span>
+              <button class="like-btn" type="button" aria-label="点赞本案例">♡ 201</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-key="花间生活 年度盛宴 品牌">
+          <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80" alt="花间生活年度盛宴品牌晚宴，花艺桌面与烛光氛围" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">品牌发布</span>
+            <h3>花间生活年度盛宴：把自然搬进宴会厅</h3>
+            <p>通过大面积花艺与自然材质，打造柔和的年度盛宴现场。品牌分享环节穿插在餐前与主菜之间，使年度盛典兼具观赏性与内容价值。</p>
+            <div class="card-meta">
+              <span>120人 · 南京</span>
+              <button class="like-btn" type="button" aria-label="点赞本案例">♡ 88</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的年度盛宴案例，请尝试其他关键词。</p>
+    </div>
+  </section>
+
+  <section class="section" id="craft" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Planning System</span>
+        <h2>年度盛宴策划体系：把复杂流程变成可控的体验</h2>
+        <p>一场年度盛宴涉及主题、场地、餐饮、舞美、流程、传播与现场执行等多个环节。我们以标准化体系承接创意，用清单和节点保证每个环节按时推进，让主办方在年度盛典筹备期间保持从容。</p>
+        <ul class="feature-list">
+          <li><span><b>主题共创：</b>从品牌年度关键词出发，形成年度盛宴的主题、主视觉与叙事结构。</span></li>
+          <li><span><b>空间规划：</b>结合场地层高、动线与人数，规划主舞台、迎宾区、餐饮区与互动区。</span></li>
+          <li><span><b>流程编排：</b>将颁奖、演讲、表演与用餐节奏合理穿插，避免年度盛宴流程松散。</span></li>
+          <li><span><b>现场执行：</b>设置执行总控、舞台监督与接待小组，确保年度盛典各环节衔接顺畅。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80" alt="年度盛宴策划现场，团队正在核对年度盛典流程表与舞台布置" loading="lazy" width="1000" height="667">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="service">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Gala Experience</span>
+        <h2>年度盛宴体验设计：从入场到离场的完整感受</h2>
+        <p>优秀的年度盛宴不只发生在舞台上。我们把体验拆解为多个可感知的节点，让嘉宾从签到、入座、用餐、参与到离场，都能感受到年度盛典的用心与秩序。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80" alt="年度盛宴签到区，嘉宾在迎宾背板前领取年度盛典纪念徽章" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">迎宾体验</span>
+            <h3>签到与主题合影区</h3>
+            <p>通过定制签到方式与主题合影区，让嘉宾在进入年度盛宴前形成第一记得住的画面，同时完成信息核验与座位引导。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80" alt="年度盛宴晚宴餐桌布置，餐具与桌花呈现年度盛典主题色调" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">餐桌体验</span>
+            <h3>餐桌美学与用餐节奏</h3>
+            <p>餐桌是年度盛宴中停留时间最长的区域，我们围绕桌花、灯光与上菜节奏，平衡观赏性与舒适度，让用餐与服务自然衔接。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="年度盛宴互动区，嘉宾参与年度盛典抽奖互动环节" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <span class="tag">互动体验</span>
+            <h3>颁奖、抽奖与团队时刻</h3>
+            <p>以轻量互动串联年度盛宴高潮，让奖项公布、团队影像与惊喜环节形成情绪起伏，避免年度盛典后段注意力流失。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="steps">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Service Process</span>
+        <h2>年度盛宴服务流程：四个阶段稳步推进</h2>
+        <p>从需求沟通到现场执行，我们以清晰的阶段划分与交付清单推进年度盛宴项目，让每个决策都有依据，每个节点都有记录。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>了解年度盛宴的参与人数、预算范围、品牌调性与关键目标，形成项目简报与初步方向。</p>
+        </div>
+        <div class="step">
+          <h3>方案共创</h3>
+          <p>输出年度盛宴主题概念、空间布局、流程框架与预算分配，围绕关键内容进行多轮打磨。</p>
+        </div>
+        <div class="step">
+          <h3>筹备落地</h3>
+          <p>确认场地、餐饮、舞美与人员配置，建立年度盛典筹备节点表，逐项推进物料与供应商确认。</p>
+        </div>
+        <div class="step">
+          <h3>现场执行</h3>
+          <p>执行团队提前进场调试，现场按流程表推进年度盛宴各环节，并在结束后完成物料回收与复盘。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="metricTitle">
+    <div class="container">
+      <div class="metrics">
+        <div class="section-head">
+          <span class="eyebrow">Why Annual Gala</span>
+          <h2 id="metricTitle">为什么选择年度盛宴团队</h2>
+          <p>我们以稳定的执行能力与细致的现场管理，帮助主办方把精力放在内容与表达上，让年度盛宴既好看，也经得起细节检视。</p>
+        </div>
+        <div class="metric-grid">
+          <div class="metric"><b>10年</b><span>年度盛宴与盛典项目经验</span></div>
+          <div class="metric"><b>56位</b><span>核心策划与执行成员</span></div>
+          <div class="metric"><b>98%</b><span>年度盛宴项目按期交付</span></div>
+          <div class="metric"><b>24h</b><span>方案初步反馈响应</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Gala Journal</span>
+        <h2>年度盛宴资讯与观察</h2>
+        <p>整理近期年度盛典与盛会晚宴的执行心得、场地观察与流程优化方法，为正在筹备年度盛宴的主办方提供参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>年度盛宴流程越长越好？不一定</h3>
+            <p>年度盛典的节奏感比时长更重要。把核心内容压缩在关键时间段内，留出真实交流的空白，往往比密集安排更容易留下记忆。</p>
+          </div>
+          <span class="tag">流程观察</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>19</b><span>10月</span></div>
+          <div>
+            <h3>年度盛宴场地选择的五个实用判断</h3>
+            <p>层高、动线、电力、餐饮容量与住宿距离，是年度盛宴选址阶段最容易被忽略却影响最大的因素，建议在看场时逐项确认。</p>
+          </div>
+          <span class="tag">场地指南</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>07</b><span>9月</span></div>
+          <div>
+            <h3>让年度盛宴主视觉贯穿现场的方法</h3>
+            <p>从邀请函、背板到餐桌细节，统一年度盛宴主视觉的材质与比例，能让现场在照片与短视频中呈现更稳定的识别度。</p>
+          </div>
+          <span class="tag">视觉设计</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>22</b><span>8月</span></div>
+          <div>
+            <h3>年度盛宴预算如何分配更合理</h3>
+            <p>建议优先保证舞台、灯光与餐饮三项核心体验，再根据剩余预算补充花艺、互动与伴手礼，避免资源分散导致整体质感下降。</p>
+          </div>
+          <span class="tag">预算建议</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>年度盛宴常见问题</h2>
+        <p>关于年度盛宴策划周期、预算范围与现场服务的常见疑问，整理如下，供主办方在筹备初期快速了解。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">年度盛宴一般需要提前多久开始筹备？<span>+</span></button>
+          <div class="faq-a"><p>建议提前2至3个月启动年度盛宴策划。若涉及大型场地、定制舞美或跨城执行，可提前至4个月以上，以便留出场地比选、方案打磨与物料制作的时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">年度盛宴的预算主要由哪些部分构成？<span>+</span></button>
+          <div class="faq-a"><p>通常包括场地与餐饮、舞台舞美、灯光音响、流程执行、花艺布置、互动装置与传播物料等。我们会根据人数与目标提供预算分配建议，帮助主办方把资源集中在最能被感知的环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以只做年度盛宴的现场执行部分吗？<span>+</span></button>
+          <div class="faq-a"><p>可以。年度盛宴团队支持单独承接现场执行、舞台监督或流程统筹，也可以与主办方已有的策划团队协同配合，按项目情况灵活配置服务范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">年度盛典现场出现流程变化如何处理？<span>+</span></button>
+          <div class="faq-a"><p>执行团队会在现场设置总控与备用方案，针对时间延误、嘉宾变动或设备异常等情况提前准备应对措施，确保年度盛宴主线流程不受影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">年度盛宴结束后是否提供复盘资料？<span>+</span></button>
+          <div class="faq-a"><p>项目结束后我们会整理现场执行记录、流程偏差说明与改进建议，形成年度盛宴复盘文档，便于主办方沉淀经验并用于下一年度调整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <span class="eyebrow">Start Your Gala</span>
+        <h2>预约年度盛宴策划咨询</h2>
+        <p>留下联系方式，我们将根据您的年度盛宴人数、场地与预算，提供初步方向建议与年度盛典筹备清单。</p>
+        <form id="contactForm" novalidate>
+          <input type="text" id="contactName" name="name" placeholder="您的称呼" aria-label="您的称呼">
+          <input type="tel" id="contactPhone" name="phone" placeholder="手机号码" aria-label="手机号码">
+          <button class="btn btn-primary" type="submit">提交预约</button>
+        </form>
+        <p class="form-hint" id="formHint" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark">宴</span> 年度盛宴</div>
+        <p>年度盛宴品牌官网，专注年度盛典、盛会晚宴与年度盛宴策划执行，以克制而完整的体验设计，帮助品牌与团队完成一年中重要的相聚时刻。</p>
+      </div>
+      <div>
+        <h3>年度盛宴服务</h3>
+        <ul>
+          <li><a href="#craft">年度盛宴策划</a></li>
+          <li><a href="#service">年度盛典体验设计</a></li>
+          <li><a href="#steps">年度盛宴现场执行</a></li>
+          <li><a href="#contact">年度盛宴预算咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#stories">年度盛宴案例</a></li>
+          <li><a href="#news">年度盛宴资讯</a></li>
+          <li><a href="#faq">年度盛宴常见问题</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系年度盛宴</h3>
+        <ul>
+          <li>咨询邮箱：hello@gala.example</li>
+          <li>服务时间：周一至周六 9:00-19:00</li>
+          <li>服务区域：上海 / 杭州 / 苏州 / 深圳 / 成都</li>
+          <li>年度盛宴预约：请在页面下方提交咨询</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 年度盛宴 版权所有</span>
+      <span>年度盛宴策划 · 年度盛典执行 · 盛会晚宴体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,idx=0;
+    sections.forEach(function(sec,i){
+      if(sec&&sec.offsetTop<=pos)idx=i;
+    });
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('#caseGrid .card');
+  var searchInput=document.getElementById('caseSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catMatch=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var qMatch=!q||text.indexOf(q)>-1;
+      var show=catMatch&&qMatch;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var m=btn.textContent.match(/(\d+)/);
+      var n=m?parseInt(m[1],10):0;
+      var liked=btn.dataset.liked==='1';
+      if(liked){
+        btn.dataset.liked='0';
+        btn.textContent='♡ '+(n-1);
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.dataset.liked='1';
+        btn.textContent='♥ '+(n+1);
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var form=document.getElementById('contactForm');
+  var hint=document.getElementById('formHint');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('contactName').value.trim();
+    var phone=document.getElementById('contactPhone').value.trim();
+    if(!name){hint.textContent='请填写您的称呼，方便我们回访。';return;}
+    if(!/^1[3-9]\d{9}$/.test(phone)){hint.textContent='请填写正确的11位手机号码。';return;}
+    hint.textContent='感谢您，年度盛宴策划顾问将在1个工作日内与您联系。';
+    form.reset();
+    showToast('预约信息已提交');
+  });
+
+  document.querySelectorAll('.card img').forEach(function(img){
+    img.addEventListener('error',function(){
+      img.style.background='linear-gradient(135deg,#f3e3bd,#e8d3e0)';
+      img.removeAttribute('src');
+      img.alt='年度盛宴现场图片';
+    });
+  });
+})();
+</script>
+</body>
+</html>
